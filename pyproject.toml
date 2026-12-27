@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "segdata-archive"
+version = "0.3.0"
+description = "Incremental dual-output document ingestion and segmented archive"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "SegData contributors"}]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: OS Independent",
+  "Topic :: Text Processing",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+  "zstandard>=0.22,<1",
+  "pypdf>=4,<7",
+  "python-docx>=1.1,<2",
+  "ebooklib>=0.18,<1",
+  "beautifulsoup4>=4.12,<5"
+]
+
+[project.optional-dependencies]
+dev = ["build>=1.2", "pytest>=8", "twine>=5", "pip-audit>=2.7"]
+
+[project.scripts]
+segdata = "segdata.cli:main"
+
+[tool.setuptools]
+packages = ["segdata"]
+include-package-data = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

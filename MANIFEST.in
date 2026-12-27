@@ -1,0 +1,4 @@
+include README.md
+include LICENSE
+recursive-include native *.cpp
+recursive-include .github/workflows *.yml
