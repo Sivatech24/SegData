@@ -9,7 +9,7 @@ description = "Incremental dual-output document ingestion and segmented archive"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
-authors = [{name = "SegData contributors"}]
+authors = [{name = "Sivatech24"}]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Programming Language :: Python :: 3",
