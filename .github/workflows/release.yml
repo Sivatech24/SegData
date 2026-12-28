@@ -38,7 +38,7 @@ jobs:
       - name: Run release tests and dependency audit
         run: |
           python -m pip install -e ".[dev]"
-          pip-audit
+          pip-audit --skip-editable
           python -m pytest -q
       - name: Build distributions
         run: |
